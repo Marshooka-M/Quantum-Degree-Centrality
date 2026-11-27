@@ -1,0 +1,7 @@
+Band,Group,BP18,CDC,CQDC,DC,QDC
+alpha,CLN3,"P7, T7, T8, P8, Pz","Fz, Fp2, Fp1, F3, P4","O2, O1, P4, P3, P8",All electrodes tied,All electrodes tied
+alpha,HV,"O2, P7, P8, O1, P4","Fz, Fp1, Fp2, F3, P4","O2, O1, P8, P4, P7",All electrodes tied,All electrodes tied
+beta,CLN3,"T8, T7, Fp2, P8, F8","Fz, Pz, P4, O1, O2","T8, T7, Fp1, Fp2, F7",All electrodes tied,All electrodes tied
+beta,HV,"P8, P7, T7, F7, T8","Fz, P3, P4, O2, O1","P8, P7, T7, O2, O1",All electrodes tied,All electrodes tied
+theta,CLN3,"Fz, Pz, Fp1, Fp2, T7","Fp1, Fp2, Fz, Pz, F3","Fp1, O1, Pz, P3, Fp2",All electrodes tied,All electrodes tied
+theta,HV,"O1, P7, O2, P8, P4","Fp2, Fp1, Fz, F3, F4","O2, O1, P8, P7, Pz",All electrodes tied,All electrodes tied
