@@ -4,25 +4,18 @@ Overview
 
 This repository contains Python implementations of quantum-inspired degree centrality measures for network analysis. The experiments include synthetic networks, protein–protein interaction networks, and complex-weighted EEG functional brain networks.
 
-Centrality Measures
-
+Measures
 Degree Centrality (DC)
-
 Quantum Degree Centrality (QDC)
-
-CDC — normalized magnitude-based centrality
-
+Complex Degree Centrality (CDC)
 Complex Quantum Degree Centrality (CQDC)
-
 Böttcher–Porter Equation (18) (BP18)
 
-The applicable centrality measures are evaluated in each experimental setting.
+The applicable measures are evaluated in each experimental setting.
 
 Repository Structure
 
-Directory
-
-Description
+Directory Description
 
 01_Synthetic_Networks
 
@@ -57,9 +50,6 @@ Dataset: OpenNeuro ds008896
 Version: 1.0.1
 
 DOI: https://doi.org/10.18112/openneuro.ds008896.v1.0.1
-
-Installation
-
 
 Reproducibility
 
